@@ -26,6 +26,10 @@ i18n.use(initReactI18next).init({
           of: "of",
           updatedAt: "Updated on",
           showLabel: "Showing",
+          userNotFoundTitle: "User not found",
+          userNotFoundDesc: "Check if you typed the name correctly or try a new search above.",
+          backHome: "Back to Home",
+          noRepos: "This user has no public repositories."
         }
       }
     },
@@ -52,6 +56,10 @@ i18n.use(initReactI18next).init({
           of: "de",
           showLabel: "Mostrando",
           updatedAt: "Atualizado em",
+          userNotFoundTitle: "Usuário não encontrado",
+          userNotFoundDesc: "Verifique se digitou o nome corretamente ou tente uma nova busca acima.",
+          backHome: "Voltar para o Início",
+          noRepos: "Este usuário não possui repositórios públicos."
         }
       }
     }
