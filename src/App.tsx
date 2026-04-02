@@ -7,8 +7,7 @@ import {
   Text, 
   VStack, 
   Heading, 
-  Button, 
-  Center 
+  Button
 } from '@chakra-ui/react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Player } from '@lottiefiles/react-lottie-player';
@@ -39,7 +38,6 @@ const StatusContext = createContext({
 });
 
 const ErrorOverlay = ({ type }: { type: 'offline' | 'token' }) => {
-  const { t } = useTranslation();
   
   return (
     <MotionBox
