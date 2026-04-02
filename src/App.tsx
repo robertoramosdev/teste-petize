@@ -5,7 +5,20 @@ import { Profile } from './pages/Profile';
 import './i18n';
 
 // Criando um tema vazio para satisfazer o Provider da v2
-const theme = extendTheme({});
+const theme = extendTheme({
+  fonts: {
+    heading: `'Inter', -apple-system, system-ui, sans-serif`,
+    body: `'Inter', -apple-system, system-ui, sans-serif`,
+  },
+  styles: {
+    global: {
+      body: {
+        bg: "white",
+        color: "gray.800",
+      },
+    },
+  },
+});
 
 function App() {
   return (
