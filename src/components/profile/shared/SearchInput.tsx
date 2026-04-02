@@ -80,8 +80,12 @@ export const SearchInput = ({ variant = 'large' }: SearchInputProps) => {
   return (
     <Box w="full" position="relative">
       <FormControl as="form" onSubmit={(e) => handleSearch(e)}>
-        <Flex gap={3} align="center">
-          <Box position="relative" flex={1}>
+        <Flex 
+          gap={3} 
+          align="center" 
+          direction={{ base: 'column', md: 'row' }}
+        >
+          <Box position="relative" w="full" flex={1}>
             <Input
               placeholder={t('home.placeholder')}
               h="48px"
@@ -101,7 +105,7 @@ export const SearchInput = ({ variant = 'large' }: SearchInputProps) => {
             type="submit"
             h="48px"
             w="full"
-            maxW={variant === 'large' ? "176px" : "100px"}
+            maxW={{ base: "full", md: variant === 'large' ? "176px" : "100px" }}
             bg="#8C19D2"
             color="white"
             isLoading={isLoading}
@@ -119,9 +123,9 @@ export const SearchInput = ({ variant = 'large' }: SearchInputProps) => {
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: -10 }}
             position="absolute"
-            top="52px"
+            top={{ base: "110px", md: "52px" }}
             left="0"
-            w={variant === 'large' ? "calc(100% - 188px)" : "full"}
+            w={{ base: "full", md: variant === 'large' ? "calc(100% - 188px)" : "full" }}
             bg="white"
             boxShadow="xl"
             borderRadius="md"

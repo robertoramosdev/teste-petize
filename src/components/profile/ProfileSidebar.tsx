@@ -28,13 +28,11 @@ interface ProfileSidebarProps {
 export const ProfileSidebar = ({ user }: ProfileSidebarProps) => {
   const { t } = useTranslation();
 
-  // Helper para formatar links externos
   const formatUrl = (url: string) => {
     if (!url) return '#';
     return url.startsWith('http') ? url : `https://${url}`;
   };
 
-  // Lógica de ação do botão de contato
   const handleContact = () => {
     if (user?.email) {
       window.location.href = `mailto:${user.email}`;
@@ -45,14 +43,13 @@ export const ProfileSidebar = ({ user }: ProfileSidebarProps) => {
     }
   };
 
-  // Define se o botão de contato deve estar ativo (se houver QUALQUER meio de contato)
   const canContact = user?.email || user?.twitter_username || user?.blog;
 
   return (
-    <VStack w="350px" spacing="40px" align="stretch" shadow={'none'} border={'none'}>
+    <VStack w={{ base: "full", md: "350px" }} spacing="24px" align="stretch">
       <Box 
         bg="white" 
-        p={8} 
+        p={{ base: 6, md: 8 }} 
         borderRadius="4px" 
         boxShadow="0px 2px 4px rgba(0, 0, 0, 0.05)"
       >
@@ -110,9 +107,8 @@ export const ProfileSidebar = ({ user }: ProfileSidebarProps) => {
             {user?.location && (
               <Flex align="center" gap={3}>
                 <Icon as={LuMapPin} w={5} h={5} />
-                {/* Ação: Abre o Google Maps com a localização */}
                 <Link 
-                  href={`https://www.google.com/maps/search/${encodeURIComponent(user.location)}`}
+                  href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(user.location)}`}
                   isExternal
                   fontSize="md"
                   _hover={{ color: '#8C19D2' }}
