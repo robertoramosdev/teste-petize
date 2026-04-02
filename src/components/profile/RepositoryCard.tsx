@@ -1,7 +1,14 @@
 import { Box, Heading, Text, Flex, Icon, VStack } from '@chakra-ui/react';
 import { LuStar } from 'react-icons/lu';
+import { useTranslation } from 'react-i18next';
 
 export const RepositoryCard = ({ repo }: { repo: any }) => {
+  const { t, i18n } = useTranslation();
+
+  const formattedDate = new Date(repo.updated_at).toLocaleDateString(
+    i18n.language === 'pt' ? 'pt-BR' : 'en-US'
+  );
+
   return (
     <Box 
       w="full" 
@@ -17,14 +24,14 @@ export const RepositoryCard = ({ repo }: { repo: any }) => {
         <Box w="full">
           <Heading size="sm" color="gray.800" mb={2}>{repo.name}</Heading>
           <Text fontSize="sm" color="gray.600" noOfLines={2}>
-            {repo.description || "Sem descrição disponível para este repositório."}
+            {repo.description || t('profile.noDescription')}
           </Text>
         </Box>
         <Flex align="center" gap={4} fontSize="xs" color="gray.500">
           <Flex align="center" gap={1}>
             <Icon as={LuStar} /> {repo.stargazers_count}
           </Flex>
-          <Text>• Atualizado há {new Date(repo.updated_at).toLocaleDateString('pt-BR')}</Text>
+          <Text>• {t('profile.updatedAt')} {formattedDate}</Text>
         </Flex>
       </VStack>
     </Box>

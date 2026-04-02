@@ -83,7 +83,7 @@ export const SearchInput = ({ variant = 'large' }: SearchInputProps) => {
         <Flex gap={3} align="center">
           <Box position="relative" flex={1}>
             <Input
-              placeholder="Search GitHub user..."
+              placeholder={t('home.placeholder')}
               h="48px"
               bg="white"
               border="1px solid"
@@ -107,7 +107,7 @@ export const SearchInput = ({ variant = 'large' }: SearchInputProps) => {
             isLoading={isLoading}
             _hover={{ bg: '#7615B3' }}
           >
-            Search
+            {t('home.button')}
           </Button>
         </Flex>
       </FormControl>
