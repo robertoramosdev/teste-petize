@@ -40,7 +40,6 @@ export const Profile = () => {
   const [error, setError] = useState(false);
 
   const observer = useRef<IntersectionObserver | null>(null);
-
   const lastElementRef = useCallback((node: HTMLDivElement) => {
     if (loadingMore || !hasMore) return;
     if (observer.current) observer.current.disconnect();
