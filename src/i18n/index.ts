@@ -29,7 +29,13 @@ i18n.use(initReactI18next).init({
           userNotFoundTitle: "User not found",
           userNotFoundDesc: "Check if you typed the name correctly or try a new search above.",
           backHome: "Back to Home",
-          noRepos: "This user has no public repositories."
+          noRepos: "This user has no public repositories.",
+          sort: {
+            updated: "Order: Updated",
+            created: "Order: Created",
+            pushed: "Order: Pushed",
+            fullName: "Order: Name",
+          }
         }
       }
     },
@@ -59,7 +65,13 @@ i18n.use(initReactI18next).init({
           userNotFoundTitle: "Usuário não encontrado",
           userNotFoundDesc: "Verifique se digitou o nome corretamente ou tente uma nova busca acima.",
           backHome: "Voltar para o Início",
-          noRepos: "Este usuário não possui repositórios públicos."
+          noRepos: "Este usuário não possui repositórios públicos.",
+          sort: {
+            updated: "Ordem: Atualizado",
+            created: "Ordem: Criado",
+            pushed: "Ordem: Pushed",
+            fullName: "Ordem: Nome",
+          }
         }
       }
     }
