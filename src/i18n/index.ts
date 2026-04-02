@@ -9,15 +9,23 @@ i18n.use(initReactI18next).init({
           title: "Github Search",
           placeholder: "Enter username",
           button: "Search",
-          error: "User not found"
+          error: "User not found",
+          notFound: "Check the username and try again."
         },
         profile: {
           repos: "Repositories",
-          followers: "Followers",
-          following: "Following",
+          followers: "followers",
+          following: "following",
           noDescription: "No description provided.",
           sortBy: "Sort by",
-          back: "Back to search"
+          back: "Back to search",
+          contact: "Contact",
+          loadingMore: "Loading other repositories...",
+          loadError: "Error loading data",
+          userNotFound: "User not found.",
+          of: "of",
+          updatedAt: "Updated on",
+          showLabel: "Showing",
         }
       }
     },
@@ -27,15 +35,23 @@ i18n.use(initReactI18next).init({
           title: "Busca GitHub",
           placeholder: "Digite o username",
           button: "Pesquisar",
-          error: "Usuário não encontrado"
+          error: "Usuário não encontrado",
+          notFound: "Verifique o nome digitado e tente novamente."
         },
         profile: {
           repos: "Repositórios",
-          followers: "Seguidores",
-          following: "Seguindo",
+          followers: "seguidores",
+          following: "seguindo",
           noDescription: "Sem descrição disponível.",
           sortBy: "Ordenar por",
-          back: "Voltar para busca"
+          back: "Voltar para busca",
+          contact: "Contato",
+          loadingMore: "Carregando outros repositórios...",
+          loadError: "Erro ao carregar dados",
+          userNotFound: "Usuário não encontrado.",
+          of: "de",
+          showLabel: "Mostrando",
+          updatedAt: "Atualizado em",
         }
       }
     }
