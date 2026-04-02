@@ -1,7 +1,7 @@
 import { Flex, Box, Image } from '@chakra-ui/react';
 import { motion } from 'framer-motion';
 import type { Variants } from 'framer-motion';
-import { SearchInput } from '../components/profile/shared/SearchInput';
+import { SearchInput } from '../components/shared/SearchInput';
 
 const MotionFlex = motion(Flex);
 const MotionBox = motion(Box);
