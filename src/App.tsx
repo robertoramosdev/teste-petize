@@ -11,7 +11,6 @@ import {
 } from '@chakra-ui/react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Player } from '@lottiefiles/react-lottie-player';
-import { useTranslation } from 'react-i18next';
 import { Home } from './pages/Home';
 import { Profile } from './pages/Profile';
 import githubApi from './api';
