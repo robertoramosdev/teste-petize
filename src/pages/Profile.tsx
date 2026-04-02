@@ -76,7 +76,7 @@ export const Profile = () => {
         setRepos(prev => (page === 1 ? data : [...prev, ...data]));
         setHasMore(data.length === 10);
       } catch (err) {
-        // Erro silencioso no carregamento de repositórios para não exibir toasts
+        // Erro silencioso conforme solicitado
       } finally {
         setLoadingMore(false);
       }
